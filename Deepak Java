@@ -1,0 +1,25 @@
+import java.util.*;
+public class Deepak{
+    public static void main(String args[]){
+        Scanner sc=new Scanner(System.in);
+        double sc=sc.nextdouble();
+        if(n>0 && n<100){
+            System.out.print(s: "0");
+        }
+        else if(n>100 && n<200){
+            double f=n*0.8;
+            System.out.print(f);
+        }
+        else if(n>200 && n<300){
+            double d=n*15;
+            System.out.print(d);
+        }
+        else if(n>=300){
+            double m=n*3;
+            System.out.print(m);
+        }
+        else{
+            System.out.print("Invalid");
+        }
+    }
+}
